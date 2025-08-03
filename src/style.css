@@ -1,0 +1,15 @@
+h1,
+p {
+  font-family: Lato;
+}
+.root {
+  height: 100%;
+}
+
+.board {
+  height: 80px;
+}
+
+.boardLabel {
+  margin: 25px;
+}
